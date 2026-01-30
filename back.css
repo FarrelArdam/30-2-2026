@@ -1,0 +1,14 @@
+.bgimage {
+    background-image: url(https://i.pinimg.com/1200x/7b/b4/5f/7bb45f567a122959248cb025c46952ad.jpg);
+    height: 1000px;
+    background-repeat: no-repeat;
+    color: white;
+}
+.bggradient {
+    background: linear-gradient(to bottom right, rgb(255, 0, 0), rgb(255, 234, 0), rgb(0, 255, 0), rgb(0, 0, 255), rgb(75, 0, 130), rgb(238, 130, 238));
+    height: 100px;
+}
+.bggradient2 {
+    background: linear-gradient(to bottom left, magenta, cyan);
+    height: 100px;
+}
